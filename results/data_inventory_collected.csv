@@ -1,0 +1,7 @@
+source,unit,collected,participants,files,note
+OASIS,MRI sessions,436,416.0,1688,1688 raw T1 (mpr) volumes
+ADNI,MRI series (scans),30,30.0,4902,"30 DICOM series, 0 NIfTI volumes, 4902 DICOM files"
+Kaggle,2-D images,6400,,6400,"6400 images in 4 class folders ['Mild_Demented', 'Moderate_Demented', 'Non_Demented', 'Very_Mild_Demented'], 0 volumes, 0 CSV files (0 rows)"
+OASIS-2,MRI sessions,373,150.0,739,longitudinal; one scan per subject used
+OASIS-3,MRI sessions,,,,balanced subset downloaded: None subjects (one T1w each)
+TOTAL,records,7239,,13729,

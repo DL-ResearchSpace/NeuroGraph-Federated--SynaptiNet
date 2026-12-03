@@ -1,0 +1,39 @@
+# Imaging and clinical data (cannot be redistributed)
+data/
+OASIS*_DATA/
+ADNI_DATA/
+*.nii
+*.nii.gz
+*.hdr
+*.img
+*.dcm
+*.tar
+*.tar.gz
+*.xlsx
+metadata.csv
+*demographics*.csv
+!results/demographics_table.csv
+oasis3_selected.csv
+All_Subjects_DXSUM.csv
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.h5
+
+# Result archives
+*.zip
+
+# Credentials
+kaggle.json
+.env
+*.netrc
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.DS_Store

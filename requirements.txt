@@ -1,0 +1,14 @@
+# Tested on Google Colab (Python 3.13, CUDA GPU). Versions from results/run_manifest.json.
+torch>=2.14
+torchvision
+numpy>=2.4
+pandas>=2.2
+scikit-learn>=1.6
+scipy
+matplotlib
+pillow
+nibabel
+pydicom
+openpyxl
+requests
+kagglehub

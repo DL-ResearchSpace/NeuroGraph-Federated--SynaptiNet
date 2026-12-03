@@ -1,0 +1,121 @@
+split,variant,C,max_depth,lr
+0,L  Logistic regression (central),0.1,,
+0,R  Random forest (central),,8.0,
+0,C1 CNN | central,,,0.001
+0,C2 CNN | FedAvg,,,0.001
+0,C3 CNN | FedBN,,,0.001
+0,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.0003
+0,S2 SynaptiNet-X | FedAvg,,,0.001
+0,P  SynaptiNet-X + FedBN (proposed),,,0.001
+1,L  Logistic regression (central),0.1,,
+1,R  Random forest (central),,8.0,
+1,C1 CNN | central,,,0.001
+1,C2 CNN | FedAvg,,,0.001
+1,C3 CNN | FedBN,,,0.0003
+1,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+1,S2 SynaptiNet-X | FedAvg,,,0.001
+1,P  SynaptiNet-X + FedBN (proposed),,,0.001
+2,L  Logistic regression (central),0.1,,
+2,R  Random forest (central),,,
+2,C1 CNN | central,,,0.0003
+2,C2 CNN | FedAvg,,,0.0003
+2,C3 CNN | FedBN,,,0.0003
+2,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+2,S2 SynaptiNet-X | FedAvg,,,0.0003
+2,P  SynaptiNet-X + FedBN (proposed),,,0.001
+3,L  Logistic regression (central),1.0,,
+3,R  Random forest (central),,,
+3,C1 CNN | central,,,0.001
+3,C2 CNN | FedAvg,,,0.0003
+3,C3 CNN | FedBN,,,0.001
+3,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+3,S2 SynaptiNet-X | FedAvg,,,0.0003
+3,P  SynaptiNet-X + FedBN (proposed),,,0.0003
+4,L  Logistic regression (central),0.1,,
+4,R  Random forest (central),,8.0,
+4,C1 CNN | central,,,0.0003
+4,C2 CNN | FedAvg,,,0.0003
+4,C3 CNN | FedBN,,,0.001
+4,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.0003
+4,S2 SynaptiNet-X | FedAvg,,,0.0003
+4,P  SynaptiNet-X + FedBN (proposed),,,0.001
+5,L  Logistic regression (central),0.1,,
+5,R  Random forest (central),,,
+5,C1 CNN | central,,,0.001
+5,C2 CNN | FedAvg,,,0.0003
+5,C3 CNN | FedBN,,,0.0003
+5,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.0003
+5,S2 SynaptiNet-X | FedAvg,,,0.001
+5,P  SynaptiNet-X + FedBN (proposed),,,0.001
+6,L  Logistic regression (central),0.1,,
+6,R  Random forest (central),,,
+6,C1 CNN | central,,,0.0003
+6,C2 CNN | FedAvg,,,0.001
+6,C3 CNN | FedBN,,,0.0003
+6,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.0003
+6,S2 SynaptiNet-X | FedAvg,,,0.001
+6,P  SynaptiNet-X + FedBN (proposed),,,0.0003
+7,L  Logistic regression (central),1.0,,
+7,R  Random forest (central),,,
+7,C1 CNN | central,,,0.0003
+7,C2 CNN | FedAvg,,,0.001
+7,C3 CNN | FedBN,,,0.001
+7,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+7,S2 SynaptiNet-X | FedAvg,,,0.001
+7,P  SynaptiNet-X + FedBN (proposed),,,0.001
+8,L  Logistic regression (central),0.1,,
+8,R  Random forest (central),,,
+8,C1 CNN | central,,,0.001
+8,C2 CNN | FedAvg,,,0.0003
+8,C3 CNN | FedBN,,,0.001
+8,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.0003
+8,S2 SynaptiNet-X | FedAvg,,,0.001
+8,P  SynaptiNet-X + FedBN (proposed),,,0.0003
+9,L  Logistic regression (central),0.1,,
+9,R  Random forest (central),,,
+9,C1 CNN | central,,,0.0003
+9,C2 CNN | FedAvg,,,0.001
+9,C3 CNN | FedBN,,,0.001
+9,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+9,S2 SynaptiNet-X | FedAvg,,,0.001
+9,P  SynaptiNet-X + FedBN (proposed),,,0.0003
+10,L  Logistic regression (central),0.1,,
+10,R  Random forest (central),,8.0,
+10,C1 CNN | central,,,0.0003
+10,C2 CNN | FedAvg,,,0.001
+10,C3 CNN | FedBN,,,0.0003
+10,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+10,S2 SynaptiNet-X | FedAvg,,,0.001
+10,P  SynaptiNet-X + FedBN (proposed),,,0.001
+11,L  Logistic regression (central),1.0,,
+11,R  Random forest (central),,,
+11,C1 CNN | central,,,0.001
+11,C2 CNN | FedAvg,,,0.001
+11,C3 CNN | FedBN,,,0.0003
+11,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.0003
+11,S2 SynaptiNet-X | FedAvg,,,0.001
+11,P  SynaptiNet-X + FedBN (proposed),,,0.001
+12,L  Logistic regression (central),0.1,,
+12,R  Random forest (central),,8.0,
+12,C1 CNN | central,,,0.001
+12,C2 CNN | FedAvg,,,0.001
+12,C3 CNN | FedBN,,,0.001
+12,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+12,S2 SynaptiNet-X | FedAvg,,,0.001
+12,P  SynaptiNet-X + FedBN (proposed),,,0.001
+13,L  Logistic regression (central),0.1,,
+13,R  Random forest (central),,,
+13,C1 CNN | central,,,0.001
+13,C2 CNN | FedAvg,,,0.001
+13,C3 CNN | FedBN,,,0.001
+13,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+13,S2 SynaptiNet-X | FedAvg,,,0.0003
+13,P  SynaptiNet-X + FedBN (proposed),,,0.0003
+14,L  Logistic regression (central),0.1,,
+14,R  Random forest (central),,8.0,
+14,C1 CNN | central,,,0.0003
+14,C2 CNN | FedAvg,,,0.0003
+14,C3 CNN | FedBN,,,0.001
+14,S1 SynaptiNet v1 (kNN) | FedAvg,,,0.001
+14,S2 SynaptiNet-X | FedAvg,,,0.001
+14,P  SynaptiNet-X + FedBN (proposed),,,0.0003

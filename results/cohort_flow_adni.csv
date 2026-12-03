@@ -1,0 +1,6 @@
+status,n
+DICOM series matching filter,28
+participants with matching series,28
+eligible participants (CN or Dementia within date window),28
+  CN,15
+  Dementia,13

@@ -1,0 +1,11 @@
+,auc_mean,auc_mean,auc_mean,auc_std,auc_std,auc_std
+dataset,ADNI,OASIS1,OASIS2,ADNI,OASIS1,OASIS2
+variant,,,,,,
+C1 CNN | central,0.533,0.793,0.721,0.303,0.101,0.136
+C2 CNN | FedAvg,0.643,0.788,0.66,0.259,0.094,0.13
+C3 CNN | FedBN,0.542,0.765,0.644,0.204,0.086,0.133
+L  Logistic regression (central),0.486,0.586,0.564,0.29,0.149,0.131
+P  SynaptiNet-X + FedBN (proposed),0.415,0.754,0.576,0.229,0.076,0.208
+R  Random forest (central),0.607,0.633,0.544,0.279,0.097,0.146
+S1 SynaptiNet v1 (kNN) | FedAvg,0.666,0.783,0.646,0.234,0.121,0.131
+S2 SynaptiNet-X | FedAvg,0.621,0.776,0.678,0.271,0.098,0.127

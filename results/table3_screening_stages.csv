@@ -1,0 +1,9 @@
+stage,OASIS1,OASIS2,OASIS3,ADNI,Kaggle
+Collected (unit as above),436,373,,30,6400
+Stage 1: source suitable for participant-level MRI analysis,yes,yes,yes,yes,no - 2-D images without participant IDs
+Participants with a readable T1 MRI,416,150,,28,-
+"Stage 2: excluded, missing/conflicting label",181,,,,-
+"Stage 2: excluded, CDR 0.5 / MCI or outside date window",70,52,0,0,-
+Final cohort: CN,135,72,0,15,-
+Final cohort: Dementia,30,26,0,13,-
+Note,,,0 eligible; random balanced subset of None downloaded,,

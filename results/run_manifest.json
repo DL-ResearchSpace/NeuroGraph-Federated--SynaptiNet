@@ -1,0 +1,84 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "device": "cuda",
+  "versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "sklearn": "1.6.1",
+    "torch": "2.14.1+cu130"
+  },
+  "config": {
+    "MODE": "images_metadata",
+    "METADATA_CSV": "/content/metadata.csv",
+    "IMG_SIZE": 128,
+    "SEED": 42,
+    "SLICE_AXIS": 2,
+    "SLICE_AXIS_BY_SOURCE": {
+      "OASIS1": 2,
+      "OASIS2": 2,
+      "OASIS3": 2,
+      "ADNI": 2
+    },
+    "CLIENTS_PER_SOURCE": 1,
+    "SLICES_PER_SCAN": 10,
+    "SLICE_FRAC": [
+      0.35,
+      0.65
+    ],
+    "N_FOLDS": 5,
+    "N_REPEATS": 3,
+    "VAL_FRACTION": 0.2,
+    "ROUNDS": 20,
+    "LOCAL_EPOCHS": 2,
+    "PATIENCE": 6,
+    "LR": 0.001,
+    "WEIGHT_DECAY": 0.0001,
+    "BATCH": 32,
+    "EVAL_BATCH": 128,
+    "N_SIM_CLIENTS": 3,
+    "CNN_CHANNELS": [
+      16,
+      32,
+      64,
+      64,
+      128
+    ],
+    "EMB": 64,
+    "HIDDEN": 64,
+    "GNN_LAYERS": 3,
+    "KNN_K": 8,
+    "DROPOUT": 0.3,
+    "CLIENT_TYPE": "dataset_defined"
+  },
+  "paths": {
+    "USE_OASIS1": true,
+    "OASIS1_MANIFEST": "/content/drive/MyDrive/OASIS_DATA/SYNAPTINET_PREPARED/verified_patient_level_manifest.csv",
+    "OASIS1_AUDIT": "/content/drive/MyDrive/OASIS_DATA/SYNAPTINET_PREPARED/all_participants_clinical_audit.csv",
+    "PATH_PREFIX_FROM": null,
+    "PATH_PREFIX_TO": null,
+    "USE_OASIS2": true,
+    "OASIS2_ROOT": "/content/drive/MyDrive/OASIS2_DATA",
+    "OASIS2_CLINICAL": "/content/drive/MyDrive/OASIS2_DATA/oasis_longitudinal_demographics.xlsx",
+    "OASIS1_CLINICAL": "/content/drive/MyDrive/OASIS_DATA/oasis_cross-sectional.csv",
+    "OASIS2_CLIENT": "own",
+    "USE_OASIS3": true,
+    "OASIS3_ROOT": "/content/drive/MyDrive/OASIS3_DATA",
+    "OASIS3_SELECTED": "/content/drive/MyDrive/OASIS3_DATA/oasis3_selected.csv",
+    "USE_ADNI": true,
+    "ADNI_DICOM_ROOT": "/content/drive/MyDrive/ADNI_DATA",
+    "ADNI_DX_CSV": "/content/drive/MyDrive/ADNI_DATA/All_Subjects_DXSUM.csv",
+    "ADNI_SERIES_FILTER": "MPRAGE",
+    "ADNI_MIN_SLICES": 100,
+    "ADNI_MAX_DAYS": 180,
+    "OUT_CSV": "/content/metadata.csv"
+  },
+  "data": {
+    "n_samples": 2910,
+    "n_subjects": 291,
+    "y_hash": "9d3633cbfa1610ea",
+    "site_hash": "8896e2856b53f214",
+    "pid_hash": "baccbbb11af0b1a7"
+  },
+  "determinism_max_diff": 0.0
+}
